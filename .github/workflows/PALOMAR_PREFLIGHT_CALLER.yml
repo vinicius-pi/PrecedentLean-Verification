@@ -8,9 +8,9 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
     with:
       repository: vinicius-pi/PrecedentLean-Capstone
-      commit: 31aba544014af3238dc634eef8d665ee78c3245e
+      commit: 6a0b76bf70ac29e53fb4fca2acc0c7eb65d225ca
       pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
-      request_id: preflight001
+      request_id: preflight002
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"comparator_config_path":"comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
